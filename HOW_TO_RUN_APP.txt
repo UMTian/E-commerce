@@ -1,0 +1,53 @@
+🚀 HOW TO RUN THE STREAMLINED AI RECOMMENDATION SYSTEM
+================================================================
+
+📦 REQUIRED PACKAGES (requirements.txt)
+=======================================
+All 16 packages needed are listed in requirements.txt:
+
+Core: pandas, numpy, scikit-learn, scipy
+Visualization: matplotlib, seaborn
+Web App: streamlit
+AI: groq, python-dotenv, sentence-transformers, faiss-cpu, torch, transformers
+Advanced: langchain, langchain-community
+
+🎯 4 SIMPLE STEPS TO RUN THE APP
+================================
+
+STEP 1: SETUP ENVIRONMENT
+--------------------------
+cd "H:\Recommendation Systems\Ecommerce-product-recommendation-system"
+python -m venv .venv
+& "h:/Recommendation Systems/.venv/Scripts/Activate.ps1"
+
+STEP 2: INSTALL PACKAGES
+-------------------------
+pip install -r requirements.txt
+(Wait 5-10 minutes for all packages to install)
+
+STEP 3: TEST THE SYSTEM
+------------------------
+python test_streamlined_system.py
+(Should show "✅ Streamlined system is ready to use!")
+
+STEP 4: RUN THE APP
+--------------------
+streamlit run streamlined_ai_system.py --server.port 8501
+(Opens in browser at http://localhost:8501)
+
+📱 USING THE APP
+================
+- TAB 1: AI Recommendations + Chatbot
+- TAB 2: Personalized Recommendations  
+- TAB 3: Market Insights
+- TAB 4: Popular Products
+
+🔧 IF SOMETHING GOES WRONG
+==========================
+- Make sure (.venv) shows in your command prompt
+- Check you're in the right folder
+- Try: pip install --upgrade pip first
+- PyTorch is large (~2GB) - be patient during installation
+
+🚀 THAT'S IT! Your AI recommendation system will be running!
+venv
